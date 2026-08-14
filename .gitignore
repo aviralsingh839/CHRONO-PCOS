@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime data (offline database, recordings, exports, baselines)
+data/
+*.db
+*.sqlite3
+*.csv
+
+# IDE
+.idea/
+.vscode/
+*.swp
